@@ -3,6 +3,7 @@
 ## Project Overview
 
 This project aims to analyze user behavior in a food startup application, identify opportunities to improve the conversion funnel, and evaluate the results of an A/A/B experiment.
+[View the complete analysis](food_app_user_behavior_analysis.ipynb)
 
 ## Project Objectives
 

@@ -17,11 +17,10 @@ This project aims to analyze user behavior in a food startup application, identi
 
 - Python
 - Pandas
-- NumPy
 - Matplotlib
 - Seaborn
 - Plotly
-- SciPy
+- Stats
 - Jupyter Notebook
 
 ## Project Workflow
